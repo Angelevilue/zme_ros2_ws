@@ -1,0 +1,4 @@
+float32 left_set_rpm
+float32 right_set_rpm
+float32 left_rpm
+float32 right_rpm
