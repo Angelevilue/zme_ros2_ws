@@ -9,4 +9,4 @@ uint8 RECOGNIZE_FAIL   = 2
 uint8 ACTION_TIMEOUT = 3
 uint8 CHARGE_CONTROL_FAIL = 4
 
-bool result
+uint8 result

@@ -9,31 +9,49 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 find_package(geometry_msgs REQUIRED)
+find_package(nav_msgs REQUIRED)
 find_package(std_msgs REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
-  "msg/MotorData.msg"
-  "msg/ImuCheck.msg"
-  "srv/GoTarget.srv"
-  "srv/ArmLift.srv"
-  "srv/ArmRotate.srv"
-  "srv/GoCharge.srv"
-  "srv/ChargerLocation.srv"
-  "srv/SetTeleopMode.srv"
-  "action/GoTarget.action"
-  "action/GoCharge.action"
-  "srv/SearchSomething.srv"
-  "msg/SearchSomething.msg"
-  "action/StorageItem.action"
-  "srv/StorageItem.srv"
-  "action/ExploreBuild.action"
-  "msg/MappingMessage.msg"
-  "action/AutomaticScraping.action"
-  "msg/TaskMessage.msg"
-  "action/SemanticNavigation.action"
-  "srv/RightArmDetect.srv"
-  DEPENDENCIES geometry_msgs std_msgs
-)
+    "srv/GoTarget.srv"
+    "srv/ArmLift.srv"
+    "srv/ArmRotate.srv"
+    "srv/ExploreBuild.srv"
+    "srv/GoCharge.srv"
+    "srv/SlamCommand.srv"
+    "srv/CloudCommand.srv"
+    "srv/SemanticMap.srv"
+    "srv/SearchSomething.srv"
+    "srv/StorageItem.srv"
+    "srv/SaveImages.srv"
+    "action/GoCharge.action"
+    "action/ExploreBuild.action"
+    "action/AutomaticScraping.action"
+    "action/SemanticNavigation.action"
+    "action/GoTarget.action"  
+    "msg/SearchSomething.msg"
+    "msg/MappingOption.msg"
+    "msg/MapOption.msg"
+    "msg/MapInfo.msg"
+    "msg/PncMessage.msg"
+    "msg/VirtualWalls.msg"
+    "msg/Semantic.msg"
+    "msg/TaskMessage.msg"
+    "msg/ObjectBox.msg"
+    "msg/ObjectSemantic.msg"
+    "msg/RoomSemantic.msg"
+    "msg/NavigationOption.msg"
+    "msg/ForbiddenZone.msg"
+    "msg/MappingStatus.msg"
+    "msg/VirtualWall.msg"
+    "msg/AudioPlay.msg"
+    "msg/MapMask.msg"
+    "msg/ModifiedMap.msg"  
+    DEPENDENCIES geometry_msgs
+    DEPENDENCIES nav_msgs
+    DEPENDENCIES std_msgs
+  )
+
 # uncomment the following section in order to fill in
 # further dependencies manually.
 # find_package(<dependency> REQUIRED)
@@ -53,3 +71,4 @@ if(BUILD_TESTING)
 endif()
 
 ament_package()
+

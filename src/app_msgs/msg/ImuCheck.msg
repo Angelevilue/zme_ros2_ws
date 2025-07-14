@@ -1,2 +1,0 @@
-float32 imu_omega
-float32 wheel_omega

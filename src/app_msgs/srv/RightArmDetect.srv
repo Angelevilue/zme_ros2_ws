@@ -1,4 +1,0 @@
-string label
----
-geometry_msgs/Pose[] target_poses
-string[] result_labels
