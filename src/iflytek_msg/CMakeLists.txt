@@ -19,6 +19,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/SetLedOn.srv"
   "srv/SetMajorMic.srv"
   "srv/StartRecord.srv"
+  "srv/RemoteTask.srv"
   "msg/PcmMsg.msg"
   DEPENDENCIES rosidl_default_generators
 )

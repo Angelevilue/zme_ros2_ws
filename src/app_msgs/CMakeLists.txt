@@ -25,7 +25,6 @@ rosidl_generate_interfaces(${PROJECT_NAME}
     "srv/StorageItem.srv"
     "srv/SaveImages.srv"
     "srv/RightArmDetect.srv"
-    "srv/RemoteTask.srv"
     "action/GoCharge.action"
     "action/ExploreBuild.action"
     "action/AutomaticScraping.action"
