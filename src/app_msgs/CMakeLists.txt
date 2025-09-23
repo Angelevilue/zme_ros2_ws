@@ -14,6 +14,7 @@ find_package(std_msgs REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
     "srv/GoTarget.srv"
+    "msg/MotionType.msg"
     "srv/ArmLift.srv"
     "srv/ArmRotate.srv"
     "srv/ExploreBuild.srv"
