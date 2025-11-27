@@ -28,6 +28,15 @@ uint8 UPLOAD_FAILED = 23
 uint8 NAVIGATION_OK = 24
 uint8 NAVIGATION_FAILED = 25
 
+uint8 CHARGING_OK = 26
+uint8 CHARGING_FAILED = 27
+
+uint8 PREVIEW_MAP_OK = 28
+uint8 PREVIEW_MAP_FAILED = 29
+
+uint8 PREVIEW_MAP_DATA_OK = 30
+uint8 PREVIEW_MAP_DATA_FAILED = 31
+
 uint8 code
 string data
 string result
@@ -36,3 +45,4 @@ uint32 map_max_y
 float32 map_resolution
 float32 map_origin_x
 float32 map_origin_y
+string[] map_list  # 地图版本列表/清单

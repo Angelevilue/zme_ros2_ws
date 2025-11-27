@@ -10,3 +10,4 @@ uint32 id
 uint8 label
 float32 orientation
 float32 distance
+string room_name #房间/区域名称
